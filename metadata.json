@@ -1,0 +1,8 @@
+{
+  "name": "Nova Orbit: Space-Elite Strategic Planner",
+  "description": "A high-fidelity, celestial-themed productivity suite featuring AI-driven mission parsing, strategic orbital mapping, and encrypted celestial logs.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
